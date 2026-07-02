@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ProjectModuleManager">
+    <modules>
+      <module fileurl="file://$PROJECT_DIR$/ProjetoBiblioteca.iml" filepath="$PROJECT_DIR$/ProjetoBiblioteca.iml" />
+      <module fileurl="file://$PROJECT_DIR$/autores-service/autores-service.iml" filepath="$PROJECT_DIR$/autores-service/autores-service.iml" />
+      <module fileurl="file://$PROJECT_DIR$/livros-service/livros-service.iml" filepath="$PROJECT_DIR$/livros-service/livros-service.iml" />
+    </modules>
+  </component>
+</project>

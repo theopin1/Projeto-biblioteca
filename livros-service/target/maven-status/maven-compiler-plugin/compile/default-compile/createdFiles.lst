@@ -1,0 +1,11 @@
+com\biblioteca\livros\service\LivroService.class
+com\biblioteca\livros\exception\ResourceNotFoundException.class
+com\biblioteca\livros\entity\Livro.class
+com\biblioteca\livros\dto\LivrosResponse.class
+com\biblioteca\livros\repository\LivrosRepository.class
+com\biblioteca\livros\exception\ApiError.class
+com\biblioteca\livros\controller\LivroController.class
+com\biblioteca\livros\exception\BusinessException.class
+com\biblioteca\livros\exception\GlobalExceptionHandler.class
+com\biblioteca\livros\dto\LivrosRequest.class
+com\biblioteca\livros\LivrosServiceApplication.class
